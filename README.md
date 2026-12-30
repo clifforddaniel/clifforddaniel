@@ -6,6 +6,9 @@ I'm a Computer Science student at WGU with a background in Biomedical Science an
 
 ## 🚧 Projects
 
+#### ShadowSculpt (work in progress)
+I'm developing [ShadowSculpt](https://shadowsculpt.com), a platform for custom sculptures shaped around two views. The source is private.
+
 #### Shipping Label Automation Tool
 I built a Python-based [shipping label automation tool](https://github.com/clifforddaniel/shipping-label-app) using OpenPyXL and tkinter. It was built for a small business and automates their shipping label creation using Excel spreadsheet inputs, reducing labor time by over 90%.
 
